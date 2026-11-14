@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# RiverMist Resort
 
-## Getting Started
+Website for **RiverMist Resort**, a tranquil riverside retreat in Nilambur, Kerala.
 
-First, run the development server:
+> This repository is currently in the **initial project setup** phase. The homepage
+> design, content, CMS integration and third-party services will be added in later
+> phases.
+
+## Tech stack
+
+- [Next.js](https://nextjs.org) 16 (App Router)
+- [React](https://react.dev) 19
+- [TypeScript](https://www.typescriptlang.org) 5
+- [Tailwind CSS](https://tailwindcss.com) 4
+- [ESLint](https://eslint.org) 9 (`eslint-config-next`)
+- [Lucide React](https://lucide.dev) icons
+
+## Requirements
+
+- Node.js 20.9 or newer (developed with Node.js 24 LTS)
+- npm
+
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command         | Description                     |
+| --------------- | ------------------------------- |
+| `npm run dev`   | Start the development server    |
+| `npm run build` | Create a production build       |
+| `npm run start` | Serve the production build      |
+| `npm run lint`  | Run ESLint                      |
+| `npm run typecheck` | Run the TypeScript compiler |
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+public/
+  fonts/                     # Self-hosted font files (when needed)
+  images/                    # Site imagery
+  videos/
+    rivermist-hero.mp4.mp4   # Client-supplied hero video (do not modify)
+src/
+  app/                       # App Router entry points
+    layout.tsx               # Root layout, fonts and metadata
+    page.tsx                 # Homepage placeholder
+    globals.css              # Tailwind entry, design tokens, base styles
+  components/
+    layout/                  # Header, footer, navigation
+    home/                    # Homepage sections (later phase)
+    ui/                      # Reusable UI primitives
+  lib/                       # Site config, fonts and shared utilities
+  types/                     # Shared TypeScript types
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Asset notes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- The client-supplied hero video is stored at
+  `public/videos/rivermist-hero.mp4.mp4`. Its filename and contents are kept
+  exactly as delivered.
 
-## Deploy on Vercel
+## Roadmap
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [ ] Homepage design and content
+- [ ] Sanity CMS integration
+- [ ] Maps and booking integrations
