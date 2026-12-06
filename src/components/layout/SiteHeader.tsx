@@ -51,6 +51,10 @@ export function SiteHeader() {
 
     if (href === "/gallery") return pathname === "/gallery";
 
+    if (href === "/journal") {
+      return pathname === "/journal" || pathname.startsWith("/journal/");
+    }
+
     if (href === "/contact") return pathname === "/contact";
 
     return false;
